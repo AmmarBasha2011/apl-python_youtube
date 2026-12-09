@@ -1,20 +1,20 @@
 {
-  "name": "python_youtube",
-  "package": "python-youtube",
-  "version": "1.0.0",
-  "title": "مكتبة python_youtube — مكتبة pyyoutube للغة APL للغة APL",
-  "description": "مكتبة pyyoutube للغة APL. كلمات عربية للغة APL تلف حزمة pyyoutube.",
-  "entry": "python_youtube_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-youtube"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_youtube"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_youtube"
+ "name": "python_youtube",
+ "package": "python-youtube",
+ "version": "1.0.0",
+ "title": "مكتبة python_youtube للغة APL",
+ "description": "مكتبة pyyoutube للغة APL. كلمات عربية للغة APL تلف حزمة pyyoutube.",
+ "entry": "python_youtube_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-youtube"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_youtube"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_youtube"
 }
